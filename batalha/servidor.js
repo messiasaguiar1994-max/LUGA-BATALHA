@@ -33,6 +33,7 @@ function limpaNome(n, reserva = 'Criatura') {
 function filtra(t, nomes = []) {
   // o nome da pessoa não passa pelo filtro (tem gente que se chama Rosa)
   t = String(t || ''); nomes = nomes.filter(Boolean); nomes.forEach((n, i) => { t = t.replace(new RegExp('(?<!\\p{L})' + escRe(n) + '(?!\\p{L})', 'gu'), `⟦${i}⟧`); });
+  t = t.replace(/\b(volt[ae]|vai|v[áa]) (pra|para|pr[áa]) (a sua |sua )?casa\b/gi, 'pode ir treinando').replace(/\bnovat[oa]\b/gi, 'principiante');
   return R.filtraFala(t).replace(/\b(loteria|bingo|cacha[çc]a|cerveja)\b/gi, 'pescaria')
     .replace(/^["“]|["”]$/g, '').replace(/^\s*(luga|chico)\s*:\s*/i, '').replace(/\s+/g, ' ').trim().replace(/⟦(\d+)⟧/g, (_, i) => nomes[i]);
 }
@@ -226,7 +227,7 @@ async function falaDoLuga(it) {
   if (it.tipo === 'batalha' && !['ganhou', 'perdeu', 'empate'].includes(it.sub) && !bat.ativa) return;
   txt = filtra(txt, [...(juntos || [it]).map(j => limpaNome(j.nome, '')), ...nomesOponentes()]).slice(0, 300);
   if (it.tipo === 'comentario') { // o comentário não aparece na tela: a resposta sempre tem o nome da pessoa
-    const n = limpaNome(it.nome); if (!new RegExp('(?<!\\p{L})' + escRe(n) + '(?!\\p{L})', 'iu').test(txt)) txt = n + ', ' + txt[0].toLowerCase() + txt.slice(1);
+    const n = limpaNome(it.nome); if (!new RegExp('(?<!\\p{L})' + escRe(semAcento(n)) + '(?!\\p{L})', 'iu').test(semAcento(txt))) txt = n + ', ' + txt[0].toLowerCase() + txt.slice(1);
     sessao.recentes.push(txt.slice(0, 90)); if (sessao.recentes.length > 5) sessao.recentes.shift();
     sessao.respondidos.set(it.nome, Date.now()); if (sessao.respondidos.size > 500) sessao.respondidos.clear();
   }
