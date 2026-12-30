@@ -21,9 +21,10 @@
   @keyframes pisca { 50% { opacity: .25; } }
   /* nome do Luga: longe da bolinha, pra ninguém achar que o ovo é o Chico */
   #placa { position: absolute; left: calc(var(--u) * 3); top: calc(var(--u) * 3); z-index: 3; color: #fff; text-shadow: 0 calc(var(--u) * .3) 0 #000, 0 0 calc(var(--u) * 1.2) rgba(0,0,0,.55); }
+  #placa em { display: inline-block; font: 900 calc(var(--u) * 4.2) 'Arial Black', Arial, sans-serif; color: #fff; background: #e1331d; border: calc(var(--u) * .4) solid #fff; border-radius: 99px; padding: calc(var(--u) * .5) calc(var(--u) * 2.4); margin-bottom: calc(var(--u) * 1.4); white-space: nowrap; text-shadow: 0 calc(var(--u) * .25) 0 rgba(0,0,0,.45); }
   #placa b { display: block; font-size: calc(var(--u) * 5.4); line-height: 1.05; } #placa span { font: 800 calc(var(--u) * 3) 'Segoe UI', Arial, sans-serif; color: #ffe066; }
   /* quem mandou agrado: foto e nome */
-  #balao { position: absolute; left: calc(var(--u) * 3); top: calc(var(--u) * 17); max-width: 58%; z-index: 4; display: flex; flex-direction: column; align-items: flex-start; gap: calc(var(--u) * .7); opacity: 0; translate: calc(var(--u) * -5) 0; transition: opacity .25s, translate .3s; }
+  #balao { position: absolute; left: calc(var(--u) * 3); top: calc(var(--u) * 24); max-width: 58%; z-index: 4; display: flex; flex-direction: column; align-items: flex-start; gap: calc(var(--u) * .7); opacity: 0; translate: calc(var(--u) * -5) 0; transition: opacity .25s, translate .3s; }
   #balao.on { opacity: 1; translate: 0 0; }
   .b-p { display: flex; align-items: center; gap: calc(var(--u) * 1.3); max-width: 100%; box-sizing: border-box; padding: calc(var(--u) * .5) calc(var(--u) * 2.2) calc(var(--u) * .5) calc(var(--u) * .5); border-radius: 99px; background: rgba(20,14,30,.62); color: #fff; }
   .b-f { width: calc(var(--u) * 7); height: calc(var(--u) * 7); flex: none; border-radius: 50%; object-fit: cover; border: calc(var(--u) * .4) solid #ffd23f; box-sizing: border-box; }
@@ -55,7 +56,7 @@
   <div id="cena"></div>
   <div id="streamer"><div id="st-corpo"></div><div id="st-cabeca"></div></div>
   <div id="st-nome"><b>●</b>Chico</div>
-  <div id="placa"><b>Luga</b><span>o ovo rabugento</span></div>
+  <div id="placa"><em>Live de Batalha</em><b>Luga</b><span>o ovo rabugento</span></div>
   <div id="balao"></div>
   <div id="faixa"><b>BATALHA!</b><span>VS</span></div>
   <div id="testes"></div>
