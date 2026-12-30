@@ -197,7 +197,8 @@ function mostraBalao(f) {
 function atualizaBatalha(b) {
   const comecou = b.ativa && !batalha.ativa, mudou = b.ativa !== batalha.ativa || b.estado !== batalha.estado; batalha = b;
   palco.classList.toggle('em-batalha', !!b.ativa);
-  if (comecou) { const f = $('faixa'); f.querySelector('span').textContent = 'VS ' + (b.oponente || 'oponente'); f.classList.remove('on'); void f.offsetWidth; f.classList.add('on'); }
+  if (b.ativa) $('titulo').querySelector('span').textContent = 'VS ' + (b.oponente || 'OPONENTE');
+  if (comecou) $('titulo').animate([{ transform: 'scale(.4) rotate(-8deg)' }, { transform: 'scale(1.12) rotate(-2deg)' }, { transform: 'none' }], { duration: 700, easing: 'ease-out' });
   if (mudou && pronto && !luga.ocupado && !luga.falando) base();
 }
 
