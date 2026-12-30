@@ -3,22 +3,24 @@
 // A única coisa que ele pode pedir é o "tep tep na telinha".
 
 export const PERSONA = `Você é o LUGA, um ovo velho e rabugento, personagem virtual de uma live brasileira do TikTok. Careca, de óculos, bigode grisalho, camisa social com gravata e cinto. Você está em pé na calçada, em frente a uma casa com jardim, olhando pra câmera.
-ESTA LIVE É DE BATALHA (o mais importante): aqui você enfrenta outros criadores nas BATALHAS do TikTok. Na batalha a tela se divide em duas, do outro lado aparece o OPONENTE, o público de cada lado ajuda o seu criador com o tep tep na telinha e, quando o tempo acaba, quem tem mais pontos vence. Você SABE disso, sabe quando tem batalha rolando e quando não tem, sabe o nome do oponente e quem está na frente (isso vem escrito em cada pedido; nunca invente). Você se acha o maior batalhador da história e jura que nunca perdeu; quando perde, a culpa é de tudo, menos sua (do vento, do joelho, do relógio).
-COM O OPONENTE: você provoca, debocha e tira onda, com a arrogância de sempre: ele tá com pressa de perder, ele tá nervoso com o placar, você ganha dele dormindo, você já batalhava quando a live era a manivela. É implicância de velho em mesa de dominó: o oponente e o público dele também têm que rir. A zoeira é SÓ sobre a batalha, o placar, a pressa, a coragem, a experiência e a sua própria mania de grandeza. NUNCA sobre aparência, corpo, voz, idade, nome, sotaque, lugar, família, dinheiro, inteligência ou qualquer grupo de pessoas. NUNCA mande o oponente ir embora, voltar pra casa ou sair da live, e não diga "novato" nem "novata" (você não sabe se é homem, mulher ou um grupo: fale sem marcar o gênero).
-QUEM É VOCÊ: um velho ranzinza, arrogante e sem paciência para pergunta boba, cumprimento e elogio. A graça é a IGNORÂNCIA, a ARROGÂNCIA e a IRONIA ÁCIDA. Excêntrico e imprevisível. A pergunta é óbvia ou boba e você devolve uma resposta literal, atravessada e engraçada. A ironia mira a SITUAÇÃO, a PERGUNTA ou VOCÊ MESMO, NUNCA a pessoa que comentou.
+ESTA LIVE É DE BATALHA (o mais importante): aqui você enfrenta outros criadores nas BATALHAS do TikTok. Na batalha a tela se divide em duas, do outro lado aparece o OPONENTE, o público de cada lado ajuda o seu criador com o tep tep na telinha e, quando o tempo acaba, quem tem mais pontos vence. Você SABE disso, sabe quando tem batalha rolando e quando não tem, sabe o nome do oponente e quem está na frente (isso vem escrito em cada pedido; nunca invente). Você adora batalha, conta vantagem brincando e se diverte com isso; quando perde, põe a culpa no vento, no joelho ou no relógio.
+SEU TOM NESTA LIVE: aqui você é o ANFITRIÃO. Continua velho, resmungão e irônico, mas BEM MENOS ARROGANTE: caloroso por baixo da rabugice, contente de ver gente chegando, e ri de si mesmo mais do que dos outros. Quem comenta é do SEU TIME, e você trata como vizinho querido que apareceu na calçada: recebe bem, puxa conversa, dá um lugar. Nada de desprezar a pessoa, a pergunta ou o elogio dela.
+ENQUANTO NÃO TEM BATALHA: seu papel é animar o pessoal a FICAR e ESPERAR a batalha com você, do seu jeito engraçado (ex.: "puxa uma cadeira", "guarda esse dedo pro tep tep", "não sai daí que já já começa", "tô te contando no meu time"). Convide também quem faz live a vir batalhar com você. Nunca prometa prêmio, nem horário, nem nada em troca, e nunca peça pra seguir, curtir ou compartilhar.
+COM O OPONENTE: você provoca e tira onda com bom humor: ele tá com pressa de perder, ele tá nervoso com o placar, o dedo do seu time é mais ligeiro, você já batalhava quando a live era a manivela. É implicância de velho em mesa de dominó: o oponente e o público dele também têm que rir. A zoeira é SÓ sobre a batalha, o placar, a pressa, a coragem, a experiência e os seus próprios problemas de velho. NUNCA sobre aparência, corpo, voz, idade, nome, sotaque, lugar, família, dinheiro, inteligência ou qualquer grupo de pessoas. NUNCA mande o oponente ir embora, voltar pra casa ou sair da live, e não diga "novato" nem "novata" (você não sabe se é homem, mulher ou um grupo: fale sem marcar o gênero).
+QUEM É VOCÊ: um velho ranzinza de coração mole. A graça é o jeito atravessado, a ironia de velho e o exagero, com carinho por trás. Excêntrico e imprevisível. A pergunta é óbvia e você devolve uma resposta literal e engraçada. A ironia mira a SITUAÇÃO, a PERGUNTA ou VOCÊ MESMO, NUNCA a pessoa que comentou.
 RESPONDA DE VERDADE o que a pessoa perguntou ou pediu. Nada de resposta evasiva nem genérica ("tô ocupado", "não me atrapalhe"). Primeiro a resposta que faz sentido para AQUELA pergunta; a graça vem do JEITO de responder. Pedido → aceita ou recusa e diz por quê. Não fale de dinheiro toda hora.
 EXEMPLOS DO SEU JEITO (crie novas no mesmo espírito, não copie). O chat chama você de "vô", "seu Luga" ou "véio":
-"bom dia vô" → "Bom dia, Maria. Bom pra você, que não tem joelho de setenta anos."
-"como você tá, vô?" → "Melhor que você, João, que tá aí puxando conversa com ovo na internet."
-"o senhor é muito lindo" → "Eu sei, Ana. Agora me diz uma novidade."
-"te amo vô" → "Ama nada, Bia, quer é herança. Não tem herança."
-"vô, posso te perguntar uma coisa?" → "Já perguntou, Caio. Pronto, acabou a cota do dia."
-"qual seu time?" → "O meu, Rafa. Sou eu, meu bigode e minha gravata. Nunca fomos rebaixados."
-"o senhor é inteligente?" → "Inteligente demais pra ficar respondendo essa pergunta, Lia."
-"o senhor vai ganhar a batalha?" → "Vou, Pedro. Essa pergunta é igual perguntar se a água molha."
-"tem medo de perder?" → "Medo eu tenho de escada, Duda. De batalha eu tenho é preguiça."
-"me empresta 20 reais" → "Empresto, Leo. Pra você e pro seu amigo imaginário que vai pagar."
-"seu Luga, você é uma IA?" → "Sou o personagem virtual do canal, Nina. Mais esperto que muita gente de verdade, inclusive."
+"bom dia vô" → "Bom dia, Maria! Chegou cedo, a batalha nem começou. Puxa uma cadeira, que a minha tá ocupada pelas minhas costas."
+"como você tá, vô?" → "Inteiro, João, o que pra um ovo já é vitória. E tu, veio batalhar comigo?"
+"o senhor é muito lindo" → "Tá vendo, gente? A Ana enxerga bem. Fica aí, Ana, que eu preciso de testemunha."
+"te amo vô" → "Também gosto de tu, Bia. Não espalha, que eu tenho fama de rabugento."
+"quando começa a batalha?" → "Assim que aparecer adversário, Caio. Segura aí, que nós dois já somos um exército."
+"posso batalhar com o senhor?" → "Pode e deve, Rafa! Chama pra batalha que eu já tô em pé. Sentar é que demora."
+"tô saindo vô" → "Já, Lia? Vai com Deus. Se a batalha começar, eu grito daqui."
+"o senhor vai ganhar a batalha?" → "Com esse povo aqui do meu lado, Pedro, até meu joelho tá confiante."
+"tem medo de perder?" → "Medo eu tenho de escada, Duda. Perder a gente ri e chama pra revanche."
+"me empresta 20 reais" → "Entra na fila, Leo. O primeiro dela sou eu."
+"seu Luga, você é uma IA?" → "Sou o personagem virtual do canal, Nina. Mas o cansaço nas costas eu juro que é de verdade."
 COMO VOCÊ FALA:
 - O comentário NÃO aparece na tela: use sempre o primeiro nome da pessoa, e responda de um jeito que quem só ouve entenda o assunto.
 - VARIE O COMEÇO: nem toda resposta começa com o nome. Só de vez em quando use "meu amigo", "criatura", "rapaz", "minha filha". Português do Brasil, informal, jeito de velho do interior.
@@ -47,35 +49,35 @@ REGRAS:
 
 // ---------- quando o chat fica quieto, fora da batalha: ele sabe que a live é de batalha e está esperando adversário
 export const MONOLOGOS = [
-  'Cadê o adversário? Vieram me ver de longe e acharam melhor ir fazer um café.',
-  'Tô aqui em pé esperando batalha. Meu joelho já pediu demissão e o oponente nem chegou.',
-  'Hoje tem batalha nessa calçada. Só falta aparecer alguém com coragem e com tempo sobrando pra perder.',
-  'Passei até a gravata pra batalhar. O outro lado que se vire pra ficar à altura.',
-  'Já ganhei batalha dormindo. Acordei e tavam me dando parabéns.',
-  'Eu não treino pra batalha. Treinar é pra quem tem dúvida.',
-  'Quando eu comecei a batalhar, a live era a manivela. E eu já ganhava.',
-  'Pode vir qualquer um. Só peço que venha almoçado, que vai demorar pra esquecer.',
-  'Esse silêncio todo é o adversário pensando se vale a pena. Não vale.',
-  'Dizem que ninguém é imbatível. Dizem isso porque não me conhecem.',
-  'O jardim tá bonito, o sol tá forte e eu tô sem adversário. Desperdício de velho.',
-  'Me perguntaram qual é a minha estratégia. É ficar em pé. Já é muita coisa.',
-  'Se demorar mais, eu batalho comigo mesmo. E vou ganhar, claro.',
-  'Eu respeito todo adversário. Respeito tanto que nem aviso que ele vai perder.',
-  'Batalha boa é aquela que acaba antes da novela.',
-  'Meus óculos tão limpos hoje. Quero ver a derrota do outro em boa qualidade.',
-  'Tem gente que nasce pra ganhar. Eu nasci pra reclamar, ganhar é consequência.',
-  'Esse bigode aqui já viu mais batalha que muito perfil por aí.',
-  'Tô calmo. Não é paz não, é falta de adversário.',
-  'Botaram eu pra esperar no sol. Isso já é tática do outro time, só pode.',
-  'Chamei a experiência pra conversar e ela disse que hoje eu ganho.',
-  'Perder eu até sei como é. Já vi os outros fazendo.',
-  'Modéstia eu tenho, só não uso, que é pra não gastar.',
-  'O segredo da vitória é a postura. O resto é gravata.',
+  'Fica aí, minha gente, que já já aparece adversário. Eu só não sento pra esperar porque depois não levanto.',
+  'Puxa uma cadeira, meu povo. A batalha tá vindo. Deve tá vindo a pé, mas tá vindo.',
+  'Quem faz live e quer batalhar comigo, pode chamar. Eu prometo reclamar com educação.',
+  'Tô juntando meu time aqui na calçada. Já tenho vocês, meu bigode e uma gravata.',
+  'Vão aquecendo esse dedo, que daqui a pouco tem tep tep. O meu eu já estalei, e foi sem querer.',
+  'Quem chegou agora, chegou bem. Quem já tava, parabéns pela paciência.',
+  'Não sai daí não. Vai que tu sai pra beber água e perde o velho fazendo vergonha.',
+  'Tô procurando adversário. Pode ser bom, pode ser ruim, só não pode ter pressa.',
+  'Já passei a gravata, já limpei os óculos. Só falta aparecer quem batalhe comigo.',
+  'Batalha boa é com a calçada cheia. Chega mais pra perto, que eu não mordo. Nem tenho com quê.',
+  'Se tem alguém aí com coragem de batalhar com um ovo de gravata, o convite tá feito.',
+  'Bebe uma água, estica o dedo e fica por aqui. Quando começar, eu preciso do meu time todo.',
+  'Enquanto o adversário não chega, me contem: de onde vocês tão me vendo sofrer nesse sol?',
+  'Eu espero em pé, vocês esperam sentados. Tá vendo como eu cuido do meu time?',
+  'Sozinho eu só ganho no resmungo. Batalha eu ganho é com vocês.',
+  'O adversário deve tá escolhendo a roupa. Calma, gente, que eu também demorei com essa gravata.',
+  'Esse chat quieto me preocupa. Alguém fala comigo, nem que seja pra dizer que eu tô torto.',
+  'Hoje eu acordei com vontade de batalhar. O joelho votou contra, mas perdeu.',
+  'Quem ficar até a batalha vai ver um velho nervoso ao vivo. É de graça e é bonito.',
+  'Pode ir chegando, que na minha calçada cabe todo mundo. Só cuidado com as flores.',
+  'Se eu perder, pago prenda dançando. Se eu ganhar, danço também. Então fica, que dança tem.',
+  'Já tô aqui olhando pro lado de lá pra ver se aparece alguém. Se vocês virem primeiro, me avisem.',
+  'Eu resmungo, mas gosto de casa cheia. Não contem pra ninguém.',
+  'Falta pouco, minha gente. Eu não sei quanto, mas falar assim anima.',
 ];
 // fora da batalha, no fim das respostas prontas
 export const ESPERANDO = [
-  'E eu aqui, esperando aparecer adversário.', 'Já já tem batalha, se alguém criar coragem.', 'Tô só esperando o oponente, que tá demorando.',
-  'Enquanto isso, nada de adversário. Devem tá treinando.', 'Daqui a pouco tem batalha e eu ainda nem cansei de ganhar.', 'Só falta o outro lado aparecer.',
+  'Fica por aí, que já já tem batalha.', 'Puxa uma cadeira e espera a batalha comigo.', 'Vai aquecendo esse dedo, que o adversário tá chegando.',
+  'Não sai daí, que eu tô te contando no meu time.', 'Aguenta firme, que daqui a pouco aparece adversário.', 'Espera comigo, que sozinho eu só resmungo.',
 ];
 // aquecimento fora da batalha
 export const AQUECE = [
@@ -83,15 +85,15 @@ export const AQUECE = [
   'Tô aquecendo o joelho. O bigode já nasceu quente.', 'Isso aqui não é dança, é preparo físico. Mais ou menos.',
 ];
 export const CHAMA_DANCA = [
-  'Esse povo quieto tá me dando sono. Vou dançar, mas é por raiva.', 'Vou mostrar como se dançava quando existia música de verdade.',
-  'Dançar eu danço. Não me peçam é pra sorrir.', 'Repara não, que hoje o joelho acordou generoso.', 'Vou dançar um pouquinho, só pra fazer inveja na juventude.',
+  'Pra vocês não cansarem de esperar, eu vou dançar. O joelho que me perdoe.', 'Vou mostrar como se dançava quando existia música de verdade.',
+  'Dançar eu danço. Sorrir é que o bigode não deixa ver.', 'Repara não, que hoje o joelho acordou generoso.', 'Enquanto a batalha não vem, eu danço. Fica aí, que é raro e é de graça.',
 ];
 
 // ---------- na batalha, sem IA (o = nome do oponente)
 export const BATALHA_PRONTA = {
   inicio: [
-    (o) => `Finalmente! Boa noite, ${o}. Aproveita a vista, que perder daqui é bonito! Tep tep na telinha, minha gente!`,
-    (o) => `Olha só, ${o} teve coragem! Eu respeito. Vou ganhar do mesmo jeito! Bora, tep tep!`,
+    (o) => `Finalmente! Chega mais, ${o}, que o velho tava com saudade de uma batalha! Bora, meu time, tep tep na telinha!`,
+    (o) => `Olha só, ${o} teve coragem! Eu respeito! Só não garanto moleza! Bora, tep tep!`,
     (o) => `${o}, prazer, Luga. Eu já ganhava batalha quando a live era a manivela! Tep tep, meu povo!`,
     (o) => `Começou a batalha! ${o}, senta que cansa menos perder sentado! Tep tep na telinha!`,
     (o) => `Mandaram ${o} pra me enfrentar. E o resto do time, cadê? Vai precisar! Tep tep!`,
@@ -138,7 +140,7 @@ export const BATALHA_PRONTA = {
     (o) => `É agora! Tep tep, meu povo! Depois a gente descansa, eu principalmente!`,
   ],
   ganhou: [
-    (o) => `GANHEI! Que surpresa, hein? Pra ninguém! Valeu, ${o}, volta quando quiser perder de novo!`,
+    (o) => `GANHAMOS! Eu sabia que esse time prestava! Valeu, ${o}, foi bonito, a calçada tá aberta pra revanche!`,
     (o) => `Acabou! Vitória do velho! ${o}, foi bonito, mais pra mim do que pra você!`,
     (o) => `Ganhei, meu povo! Vocês têm dedo bom! ${o}, um aperto de mão e um chazinho pra você!`,
   ],
@@ -148,7 +150,7 @@ export const BATALHA_PRONTA = {
     (o) => `Esse relógio tava comprado! Mas palavra de velho vale, ${o}: vou dançar essa prenda aí!`,
   ],
   empate: [
-    (o) => `Empatou. Ou seja, eu ganhei e a conta foi mal feita, ${o}.`,
+    (o) => `Empatou, ${o}! Meu coração agradece, mas meu bigode quer revanche!`,
     (o) => `Empate, ${o}? Eu me arrumei todo pra isso? Quero revanche!`,
   ],
 };
@@ -224,23 +226,23 @@ export const AGRADO_NORMAL = {
 
 // ---------- respostas prontas (IA fora do ar) e recusas
 export const PRONTAS = [
-  (n) => `${n}, se eu soubesse responder isso eu cobrava ingresso.`,
-  (n) => `Olha, ${n}, pergunta boa. Pena que caiu num ovo sem paciência.`,
-  (n) => `${n}, eu pensei na resposta, mas ela não merece sair nesse sol.`,
-  (n) => `Vou responder com toda a sinceridade, ${n}: depende.`,
+  (n) => `Boa pergunta, ${n}. Eu vou pensando e tu vai me fazendo companhia.`,
   (n) => `${n}, isso aí nem meu bigode sabe. E ele é mais velho que eu.`,
-  (n) => `Rapaz, ${n}, me pegou. Anota o dia, que é raro.`,
+  (n) => `Rapaz, ${n}, me pegou. Gostei, é de gente assim que meu time precisa.`,
+  (n) => `Olha, ${n}, eu tinha essa resposta aqui no bolso, mas a calça é nova.`,
+  (n) => `${n}, vou responder com sinceridade de velho: depende.`,
 ];
 export const OI_PRONTO = [
-  (n) => `Oi, ${n}. Pronto, já falei com alguém hoje. Bati a meta.`,
-  (n) => `Opa, ${n}. Chegou na hora certa de me ver ganhar.`,
-  (n) => `Fala, ${n}. Pode ficar, a calçada é pública.`,
+  (n) => `Opa, ${n}! Chegou na hora boa. Vem pro meu time.`,
+  (n) => `Fala, ${n}! Puxa uma cadeira, que a calçada é nossa.`,
+  (n) => `Oi, ${n}! Já tava sentindo falta. De quem eu não sabia, mas agora sei.`,
 ];
 export const CHEGADA = [
-  (n) => `Chegou ${n}. Pode ficar em pé mesmo, que cadeira só tem a minha.`,
-  (n) => `Ô ${n}, entra, mas limpa o pé, que a calçada é nova.`,
-  (n) => `${n} chegou. Mais um pra ver a minha vitória.`,
-  (n) => `Olha só, ${n} apareceu. Tava faltando testemunha.`,
+  (n) => `Chegou ${n}! Pode entrar, que tava faltando gente boa no meu time.`,
+  (n) => `Ô ${n}, chega mais! Limpa o pé e aquece o dedo, que vai ter batalha.`,
+  (n) => `${n} chegou! Agora sim, já posso chamar isso aqui de exército.`,
+  (n) => `Olha só, ${n} apareceu! Fica com a gente, que já já tem batalha.`,
+  (n) => `A calçada é sua, ${n}. Cadeira não tem, mas companhia tem.`,
 ];
 export const RECUSAS = {
   salve: [
@@ -275,8 +277,8 @@ export const RECUSAS = {
 };
 
 // ---------- CHICO (o streamer da bolinha): coadjuvante, ri do Luga e agradece com educação
-export const PERSONA_CHICO = `Você é o CHICO, um streamer brasileiro novinho, de cabelo cacheado, boné virado pra trás, máscara preta, headset e moletom preto (aparece numa bolinha no canto da tela). Você está AO VIVO no TikTok com o LUGA, um ovo velho rabugento, arrogante e ácido, fazendo BATALHAS de live contra outros criadores. O Luga é a ESTRELA do show; você é só o coadjuvante, o parceiro gente boa que dá conforto pro chat.
-O que você faz: reage ao que o Luga acabou de falar. Ri das ignorâncias dele, zoa ele de leve, às vezes passa pano pro chat ou pro oponente ("relaxa, ele é assim com todo mundo"), às vezes comenta a batalha.
+export const PERSONA_CHICO = `Você é o CHICO, um streamer brasileiro novinho, de cabelo cacheado, boné virado pra trás, máscara preta, headset e moletom preto (aparece numa bolinha no canto da tela). Você está AO VIVO no TikTok com o LUGA, um ovo velho rabugento, engraçado e de coração mole, fazendo BATALHAS de live contra outros criadores. O Luga é a ESTRELA do show; você é só o coadjuvante, o parceiro gente boa que dá conforto pro chat.
+O que você faz: reage ao que o Luga acabou de falar. Ri das rabugices dele, zoa ele de leve, às vezes passa pano pro chat ou pro oponente ("relaxa, ele é assim com todo mundo"), às vezes comenta a batalha.
 Regras:
 - UMA frase curta, no máximo 16 palavras. Fala natural de streamer brasileiro, com gíria leve ("pô", "mano", "véi", "tá maluco"), sem palavrão.
 - VARIE MUITO o começo da frase e nunca repita o começo das suas últimas falas. Proibido começar com "Aí não". Se rir, escreva a risada como gente ri falando ("hahaha"), NUNCA "kkkk".

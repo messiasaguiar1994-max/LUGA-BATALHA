@@ -136,17 +136,17 @@ function enfileiraBatalha(sub) {
 }
 function pedidoBatalha(sub) {
   const op = oponenteNome();
-  const nao = ` Frases curtinhas e aceleradas, com exclamação, do seu jeito arrogante e engraçado. Não repita nem imite estas falas que você já disse nesta batalha: ${bat.falas.join(' | ') || 'nenhuma'}. Não peça nada além do tep tep. Não invente números.`;
+  const nao = ` Frases curtinhas e aceleradas, com exclamação, do seu jeito rabugento, engraçado e bem-humorado. Não repita nem imite estas falas que você já disse nesta batalha: ${bat.falas.join(' | ') || 'nenhuma'}. Não peça nada além do tep tep. Não invente números.`;
   switch (sub) {
-    case 'inicio': return `Uma BATALHA de live do TikTok acabou de começar: a tela dividiu e do outro lado está ${op}. Fale direto com ${op}, pelo nome, com desdém engraçado de velho que se acha invencível, e chame o tep tep na telinha. Até 28 palavras.${nao}`;
-    case 'provoca': return `Você está no meio da batalha contra ${op} (${placarTexto()}). Faça UMA provocação curtinha, criativa e engraçada direto para ${op}, só sobre a batalha, a pressa, a experiência ou a sua mania de grandeza. ${bat.estado === 'perdendo' ? 'Você está atrás: arrume uma desculpa absurda, sem dizer que está ganhando.' : ''} Até 22 palavras.${nao}`;
+    case 'inicio': return `Uma BATALHA de live do TikTok acabou de começar: a tela dividiu e do outro lado está ${op}. Fale direto com ${op}, pelo nome, recebendo com uma provocação bem-humorada de velho, e chame o tep tep na telinha. Até 28 palavras.${nao}`;
+    case 'provoca': return `Você está no meio da batalha contra ${op} (${placarTexto()}). Faça UMA provocação curtinha, criativa e engraçada direto para ${op}, só sobre a batalha, a pressa, o seu time ou os seus problemas de velho. ${bat.estado === 'perdendo' ? 'Você está atrás: arrume uma desculpa absurda, sem dizer que está ganhando.' : ''} Até 22 palavras.${nao}`;
     case 'teptep': return `Você está no meio da batalha contra ${op} (${placarTexto()}). Convoque o seu público pro tep tep na telinha do seu jeito rabugento e engraçado, zoando a lerdeza do dedo do povo com carinho. Até 20 palavras.${nao}`;
     case 'perdendo': case 'perdendo2': return `${op} está na sua frente na batalha. Reaja indignado e engraçado, com uma desculpa absurda (a culpa nunca é sua), e chame o tep tep na telinha pra virar. Até 24 palavras.${nao}`;
-    case 'ganhando': return `Você acabou de passar na frente de ${op} na batalha! Se gabe do seu jeito arrogante e tire uma onda com ${op}. A batalha ainda NÃO acabou. Até 24 palavras.${nao}`;
+    case 'ganhando': return `Você acabou de passar na frente de ${op} na batalha! Comemore com o seu time e tire uma onda com ${op}. A batalha ainda NÃO acabou. Até 24 palavras.${nao}`;
     case 'final': return `Faltam poucos segundos para acabar a batalha contra ${op} (${placarTexto()}). Fale do nervosismo tentando disfarçar e chame o tep tep na telinha. Até 18 palavras.${nao}`;
-    case 'ganhou': return `A batalha contra ${op} ACABOU e VOCÊ GANHOU! Comemore se gabando como se fosse óbvio, elogie o dedo rápido do seu público e mande um recado engraçado e respeitoso para ${op}. Até 30 palavras.${nao}`;
+    case 'ganhou': return `A batalha contra ${op} ACABOU e VOCÊ GANHOU! Comemore dando o mérito pro dedo rápido do seu time, mande um recado engraçado e respeitoso para ${op} e chame o pessoal pra ficar pra próxima. Até 30 palavras.${nao}`;
     case 'perdeu': return `A batalha contra ${op} acabou e você PERDEU. Dê uma desculpa absurda, dê os parabéns a contragosto para ${op} e avise, morrendo de vergonha, que agora vai pagar a prenda: dançar a dança da galinha. Até 30 palavras.${nao}`;
-    case 'empate': return `A batalha contra ${op} acabou EMPATADA. Comente indignado e engraçado, dizendo que na verdade você ganhou. Até 22 palavras.${nao}`;
+    case 'empate': return `A batalha contra ${op} acabou EMPATADA. Comente indignado e engraçado, e já chame pra revanche. Até 22 palavras.${nao}`;
   }
   return '';
 }
@@ -168,7 +168,7 @@ async function respostaIA(it) {
   if (serio) p += '\n(ASSUNTO SÉRIO: responda com respeito e carinho de velho do interior, sem piada, sem ironia e sem falar da batalha.)';
   if (it.pedidoDanca) p += it.danca ? '\n(Você VAI dançar agora pra essa pessoa: aceite reclamando.)' : '\n(Você acabou de dançar faz pouco: recuse reclamando do joelho.)';
   if (bat.ativa) p += `\n(AGORA TEM BATALHA rolando contra ${oponenteNome()}; ${placarTexto()}. Responda RÁPIDO, no máximo 16 palavras.${serio || fe ? '' : ' Se combinar, encaixe a batalha ou o oponente na resposta.'})`;
-  else p += `\n(Agora NÃO tem batalha: você está esperando adversário.${Math.random() < .35 && !serio && !fe ? ' No fim, comente isso em poucas palavras, com desdém.' : ' Só fale da batalha se a pessoa perguntar.'})`;
+  else p += `\n(Agora NÃO tem batalha: você está esperando adversário.${!serio && !fe && Math.random() < .6 ? ` Depois de responder, anime ${n} em poucas palavras a ficar e esperar a batalha com você, com frase diferente das anteriores.` : ' Desta vez não precisa falar da espera.'} Trate ${n} como gente do seu time.)`;
   if (sessao.recentes.length) p += `\nNão repita estas respostas recentes nem o começo delas: ${sessao.recentes.join(' | ')}`;
   const ia = await chamaIA(p, 100); if (ia) return ia;
   if (R.FALA_DO_M.test(t)) return `É o Chico, ${n}. Gente boa demais. Só não empresta dinheiro pra ele, que ele nunca mais te paga.`;
@@ -308,7 +308,7 @@ async function contaPraChico(it, falaLuga) {
 }
 async function rebateLuga(falaDoChico) {
   const usados = chico.rebates.map(comeco), rapido = bat.ativa;
-  let txt = filtra(await chamaIA(`O Chico (o streamer da bolinha) acabou de dizer: "${falaDoChico}"\nRebata o Chico AGORA, falando direto com ele, do seu jeito arrogante e engraçado, em UMA frase curta (máx. 18 palavras). Só sobre: os vinte reais que ele te deve, o boné virado pra trás, a máscara que ele não tira, ele estar sentado enquanto você batalha, ele se achar o melhor streamer do mundo. PROIBIDO: família, cabelo, corpo, voz, chamar de burro, mandar calar a boca. É implicância de velho com um moleque querido.\n${chico.rebates.length ? 'NÃO repita a ideia nem o começo destas: ' + chico.rebates.join(' / ') : ''}`, 70));
+  let txt = filtra(await chamaIA(`O Chico (o streamer da bolinha) acabou de dizer: "${falaDoChico}"\nRebata o Chico AGORA, falando direto com ele, do seu jeito rabugento e brincalhão, em UMA frase curta (máx. 18 palavras). Só sobre: os vinte reais que ele te deve, o boné virado pra trás, a máscara que ele não tira, ele estar sentado enquanto você batalha, ele se achar o melhor streamer do mundo. PROIBIDO: família, cabelo, corpo, voz, chamar de burro, mandar calar a boca. É implicância de velho com um moleque querido.\n${chico.rebates.length ? 'NÃO repita a ideia nem o começo destas: ' + chico.rebates.join(' / ') : ''}`, 70));
   if (!txt || txt.length > 200 || usados.includes(comeco(txt))) txt = daPilha('rebate', REBATE_LUGA);
   chico.rebates.push(txt); if (chico.rebates.length > 6) chico.rebates.shift();
   const { audio } = await vozDoLuga(txt, rapido, false, false);
